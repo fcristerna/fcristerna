@@ -9,7 +9,7 @@ Digital IA.
 | [Grove OS](https://github.com/fcristerna/grove-os) | [Pulse](https://github.com/fcristerna/pulse-app) |
 |---|---|
 | Local-first app for my tasks, agenda, studies, finances and job applications, on my own laptop. Python, Node.js, SQLite, PostgreSQL. | Offline-first iPhone app for workouts, training plans and my own Apple Health data, with a read-only Mac companion. Swift, SwiftUI, SQLite, HealthKit. |
-| <a href="https://github.com/fcristerna/grove-os"><img src="https://raw.githubusercontent.com/fcristerna/grove-os/main/docs/screenshots/home.png" alt="Grove OS: Home" width="420"></a> | <p align="center"><a href="https://github.com/fcristerna/pulse-app"><img src="https://raw.githubusercontent.com/fcristerna/pulse-app/main/docs/screenshots/trends.png" alt="Pulse: Trends" width="190"></a></p> |
+| <a href="https://github.com/fcristerna/grove-os"><img src="https://raw.githubusercontent.com/fcristerna/grove-os/main/docs/screenshots/agenda-week.png" alt="Grove OS: weekly agenda" width="420"></a> | <p align="center"><a href="https://github.com/fcristerna/pulse-app"><img src="https://raw.githubusercontent.com/fcristerna/pulse-app/main/docs/screenshots/trends.png" alt="Pulse: Trends" width="190"></a></p> |
 
 #### Other projects
 
